@@ -1,8 +1,9 @@
 <?php
 include 'config.php';
 
-$client_id = '232760793254-blcm96cq5cap90op17nrgnkkflednv5v.apps.googleusercontent.com';
-$client_secret = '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';
+$client_id = "YOUR_GOOGLE_CLIENT_ID";
+$client_secret = "YOUR_SECRET";
+
 $redirect_uri = 'http://localhost:9000/callback.php';
 
 if (isset($_GET['code'])) {
